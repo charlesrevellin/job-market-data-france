@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Market Data France — Charles Revellin</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f5f8ff;
+            color: #222;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 2.5rem;
+            max-width: 520px;
+            width: 90%;
+            box-shadow: 0 8px 32px rgba(31,119,180,0.12);
+            text-align: center;
+        }
+        .badge {
+            background: linear-gradient(90deg, #1F77B4, #0d47a1);
+            color: white;
+            border-radius: 8px;
+            padding: 1.2rem 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .badge h1 { font-size: 1.5rem; margin-bottom: 0.3rem; }
+        .badge p { font-size: 0.9rem; opacity: 0.85; }
+        .description {
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+        }
+        .stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+        .tag {
+            background: #f0f7ff;
+            color: #1F77B4;
+            border: 1px solid #bee3f8;
+            border-radius: 20px;
+            padding: 0.3rem 0.9rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+        .buttons { display: flex; flex-direction: column; gap: 0.8rem; }
+        .btn {
+            display: block;
+            padding: 0.9rem;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: opacity 0.2s;
+        }
+        .btn:hover { opacity: 0.85; }
+        .btn-primary {
+            background: linear-gradient(90deg, #1F77B4, #0d47a1);
+            color: white;
+        }
+        .btn-secondary {
+            background: #f0f7ff;
+            color: #1F77B4;
+            border: 2px solid #1F77B4;
+        }
+        .author {
+            margin-top: 1.5rem;
+            font-size: 0.8rem;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="badge">
+            <h1>📊 Job Market Data France</h1>
+            <p>Pipeline end-to-end — API France Travail</p>
+        </div>
+
+        <p class="description">
+            Projet Data Engineering complet : collecte d'offres d'emploi via l'API officielle 
+            France Travail, nettoyage, stockage SQLite et visualisation interactive via Streamlit.
+            <br><br>
+            <strong>396 offres réelles</strong> — Data Analyst, Data Scientist, Data Engineer, Business Analyst...
+        </p>
+
+        <div class="stack">
+            <span class="tag">Python</span>
+            <span class="tag">API France Travail</span>
+            <span class="tag">OAuth2</span>
+            <span class="tag">SQLite</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">Altair</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">GitHub</span>
+        </div>
+
+        <div class="buttons">
+            <a class="btn btn-primary" href="https://job-market-data-france.streamlit.app/" target="_blank">
+                🚀 Voir le dashboard en ligne
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/charlesrevellin/job-market-data-france" target="_blank">
+                💻 Voir le code sur GitHub
+            </a>
+        </div>
+
+        <p class="author">Projet réalisé par Charles Revellin</p>
+    </div>
+</body>
+</html>
