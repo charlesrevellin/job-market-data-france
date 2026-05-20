@@ -1,0 +1,20 @@
+[
+  {
+    "job_id": "1",
+    "title": "Data Analyst",
+    "company": "Company A",
+    "location": "Paris",
+    "contract": "CDI",
+    "experience": "Junior",
+    "date_collected": "2026-02-23T16:22:03.105157"
+  },
+  {
+    "job_id": "2",
+    "title": "Data Scientist",
+    "company": "Company B",
+    "location": "Lyon",
+    "contract": "CDI",
+    "experience": "Confirmé",
+    "date_collected": "2026-02-23T16:22:03.105181"
+  }
+]

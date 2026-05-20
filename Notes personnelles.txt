@@ -1,0 +1,2 @@
+J’ai commencé avec des données mock réalistes pour valider tout le pipeline end-to-end.
+Une fois l’ingestion et le stockage fonctionnels, j’ai prévu de migrer vers l’API officielle France Travail (j’ai déjà le compte partenaire, il ne reste qu’à coller le token).
